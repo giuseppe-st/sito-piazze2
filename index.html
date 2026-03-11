@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Piazze Siciliane</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Piazze Siciliane</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="piazze.html">Piazze</a>
+<a href="attivita.html">Attività</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<img class="slide active" src="image/piazza ct 1.jpg">
+<img class="slide" src="image/piazza-pretoria.jpg">
+<img class="slide" src="image/piazza si.jpg">
+<img class="slide" src="image/piazza ta sfondo.jpg">
+
+<div class="hero-text">
+
+<h1>Le Piazze più Belle della Sicilia</h1>
+
+<p>Scopri i luoghi più iconici delle città siciliane.</p>
+
+</div>
+
+</section>
+
+
+<div class="container fade">
+
+<h2>Le principali piazze</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="image/piazza ct2.jpg">
+
+<div class="card-content">
+
+<h3>Piazza del Duomo - Catania</h3>
+
+<p>Il cuore storico della città dominato dalla Fontana dell'Elefante.</p>
+
+<a href="piazza-catania.html">Scopri</a>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<img src="image/piazza pa3.jpeg">
+
+<div class="card-content">
+
+<h3>Piazza Pretoria - Palermo</h3>
+
+<p>Una delle piazze più affascinanti del centro storico.</p>
+
+<a href="piazza-palermo.html">Scopri</a>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<img src="image/piazza si 4.jpeg">
+
+<div class="card-content">
+
+<h3>Piazza del Duomo - Siracusa</h3>
+
+<p>Una piazza barocca nel cuore dell'isola di Ortigia.</p>
+
+<a href="piazza-siracusa.html">Scopri</a>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<img src="image/piazza 1Ta.jpeg">
+
+<div class="card-content">
+
+<h3>Piazza IX Aprile - Taormina</h3>
+
+<p>Una terrazza panoramica con vista sull'Etna.</p>
+
+<a href="piazza-taormina.html">Scopri</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="container fade">
+
+<h2>Galleria</h2>
+
+<div class="gallery">
+
+<img src="image/piazza ct 3.jpg" onclick="openLightbox(this.src)">
+<img src="image/piazza pa2.jpeg" onclick="openLightbox(this.src)">
+<img src="image/piazza si1.jpeg" onclick="openLightbox(this.src)">
+<img src="image/piazza 4Ta.jpeg" onclick="openLightbox(this.src)">
+
+</div>
+
+</div>
+
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+<img id="lightbox-img">
+</div>
+
+
+<div class="container fade">
+
+<h2>Dove si trovano</h2>
+
+<iframe
+src="https://www.google.com/maps?q=Sicilia&output=embed"
+width="100%"
+height="400">
+</iframe>
+
+</div>
+
+
+<footer>
+
+<p>Sito informativo sulle piazze siciliane</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
